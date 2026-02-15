@@ -1,0 +1,43 @@
+{
+    "name": "pos-system-root",
+    "version": "1.0.0",
+    "description": "Root for Supermarket POS System",
+    "main": "main.js",
+    "build": {
+        "appId": "com.superpos.app",
+        "productName": "SuperPOS",
+        "directories": {
+            "output": "dist"
+        },
+        "win": {
+            "target": "dir"
+        },
+        "asar": false,
+        "files": [
+            "main.js",
+            "backend/**/*",
+            "frontend/out/**/*",
+            "package.json"
+        ]
+    },
+    "scripts": {
+        "install-all": "npm install --prefix backend && npm install --prefix frontend",
+        "dev-backend": "npm run dev --prefix backend",
+        "dev-frontend": "npm run dev --prefix frontend",
+        "build-frontend": "npm run build --prefix frontend",
+        "electron:dev": "concurrently \"npm run dev-backend\" \"npm run dev-frontend\" \"wait-on http://127.0.0.1:3000/pos && set ELECTRON_RUN_AS_NODE=&& electron .\"",
+        "electron:pos": "set ELECTRON_RUN_AS_NODE=&& electron .",
+        "electron:build": "npm run build-frontend && electron-builder"
+    },
+    "devDependencies": {
+        "concurrently": "^9.1.2",
+        "electron": "^34.2.0",
+        "electron-builder": "^26.7.0",
+        "electron-is-dev": "^3.0.1",
+        "wait-on": "^8.0.2"
+    },
+    "dependencies": {
+        "@tailwindcss/postcss": "^4.1.18",
+        "tailwindcss": "^4.1.18"
+    }
+}

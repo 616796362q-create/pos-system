@@ -1,0 +1,16 @@
+{
+    "saleItems": [
+        {
+            "product": "698e3716241a3e0f4e7e2b4a",
+            "productName": "Coca Cola 500ml",
+            "quantity": 3,
+            "priceAtSale": 1.50,
+            "subtotal": 4.50
+        }
+    ],
+    "totalAmount": 4.50,
+    "taxAmount": 0,
+    "paymentMethod": "cash",
+    "amountPaid": 5.00,
+    "changeGiven": 0.50
+}

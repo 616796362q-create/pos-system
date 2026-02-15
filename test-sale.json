@@ -1,0 +1,16 @@
+{
+    "saleItems": [
+        {
+            "product": "67ad1234567890abcdef1234",
+            "productName": "Test Product",
+            "quantity": 2,
+            "priceAtSale": 10.50,
+            "subtotal": 21.00
+        }
+    ],
+    "totalAmount": 21.00,
+    "taxAmount": 0,
+    "paymentMethod": "cash",
+    "amountPaid": 25.00,
+    "changeGiven": 4.00
+}
