@@ -13,6 +13,7 @@
             "target": "dir"
         },
         "asar": false,
+        "icon": "frontend/src/app/favicon.ico",
         "files": [
             "main.js",
             "backend/**/*",
@@ -25,7 +26,7 @@
         "dev-backend": "npm run dev --prefix backend",
         "dev-frontend": "npm run dev --prefix frontend",
         "build-frontend": "npm run build --prefix frontend",
-        "electron:dev": "concurrently \"npm run dev-backend\" \"npm run dev-frontend\" \"wait-on http://127.0.0.1:3000/pos && set ELECTRON_RUN_AS_NODE=&& electron .\"",
+        "electron:dev": "concurrently \"npm run dev-backend\" \"npm run dev-frontend\" \"wait-on http://127.0.0.1:3000/dashboard && set ELECTRON_RUN_AS_NODE=&& electron .\"",
         "electron:pos": "set ELECTRON_RUN_AS_NODE=&& electron .",
         "electron:build": "npm run build-frontend && electron-builder"
     },

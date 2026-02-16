@@ -62,7 +62,11 @@ exports.createSale = async (req, res) => {
 // @access  Public
 exports.getAllSales = async (req, res) => {
     try {
-        const sales = await Sale.find()
+        const { cashierId } = req.query;
+        const query = cashierId ? { cashier: cashierId } : {};
+
+        const sales = await Sale.find(query)
+            .populate('cashier', 'name')
             .sort({ createdAt: -1 })
             .limit(100);
 

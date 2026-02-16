@@ -28,7 +28,7 @@ function createWindow() {
 
     if (isDev) {
         // In development, load from dev server
-        const startUrl = 'http://127.0.0.1:3000/pos';
+        const startUrl = 'http://127.0.0.1:3000/dashboard';
         const loadWithRetry = () => {
             win.loadURL(startUrl).catch(() => {
                 console.log('Dev server not ready, retrying in 1s...');
