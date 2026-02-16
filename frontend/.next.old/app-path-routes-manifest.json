@@ -1,0 +1,14 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/dashboard/inventory/page": "/dashboard/inventory",
+  "/dashboard/page": "/dashboard",
+  "/dashboard/sales/page": "/dashboard/sales",
+  "/dashboard/settings/page": "/dashboard/settings",
+  "/dashboard/settings/profile/page": "/dashboard/settings/profile",
+  "/dashboard/settings/store/page": "/dashboard/settings/store",
+  "/dashboard/users/page": "/dashboard/users",
+  "/favicon.ico/route": "/favicon.ico",
+  "/page": "/",
+  "/pos/page": "/pos"
+}
